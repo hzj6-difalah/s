@@ -21,7 +21,7 @@ const path = require('path');
 // ==========================================
 const CONFIG = {
   TOKEN: 'PUT_YOUR_BOT_TOKEN_HERE',
-  CLIENT_ID: 'PUT_YOUR_CLIENT_ID_HERE',
+  CLIENT_ID: '1577398916729536797',
   PREFIX: '!',
   LOG_CHANNEL_NAME: 'security-log',
   DATA_FILE: path.join(__dirname, 'security-data.json'),
